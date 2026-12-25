@@ -26,3 +26,6 @@ updates:
       - dependency-name: "pytest"
       - dependency-name: "pytest-asyncio"
       - dependency-name: "pytest-cov"
+      # habluetooth is pinned in requirements-test.txt to the version the
+      # pinned homeassistant release requires; it moves together with it.
+      - dependency-name: "habluetooth"
