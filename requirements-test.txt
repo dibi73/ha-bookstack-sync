@@ -3,3 +3,8 @@ pytest-asyncio<2
 pytest-cov
 aioresponses
 pytest-homeassistant-custom-component
+# Must match the habluetooth pin of the homeassistant version in requirements.txt
+# (components/bluetooth/manifest.json). Unpinned, pip installs habluetooth 10.x,
+# whose habluetooth.util no longer has recover_adapter, which the
+# pytest-homeassistant-custom-component fixtures patch -> every test errors.
+habluetooth==6.26.5
